@@ -1,0 +1,13 @@
+{
+  "name": "newshub",
+  "version": "2.0.0",
+  "private": true,
+  "description": "NewsHub desktop news application",
+  "workspaces": [
+    "apps/desktop",
+    "apps/frontend",
+    "apps/backend"
+  ],
+  "scripts": {},
+  "license": "ISC"
+}
